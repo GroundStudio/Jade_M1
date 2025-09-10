@@ -2,9 +2,9 @@ GroundStudio Jade M1
 ====================================
 ![JadeM1](https://github.com/GroundStudio/Jade_M1/assets/77836107/a749d6a3-8643-4140-8c8d-1e7e4f3687f9)
 
-Get it from [ardushop.ro](https://ardushop.ro/ro/118-groundstudio)
+Get it from [ardushop.ro](https://ardushop.ro/en/development-boards/1937-groundstudio-jade-m1-6427854029508.html)
 
-Explore all the GroundStudio products at [GroundStudio.ro](https://groundstudio.ro/)
+Explore all the GroundStudio products at [ardushop.ro](https://ardushop.ro/en/37-groundstudio)
 
 Description
 -------------------
